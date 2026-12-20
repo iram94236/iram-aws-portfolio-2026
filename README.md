@@ -37,3 +37,24 @@ https://github.com/iram94236/iram-aws-portfolio-2026
 
 ## Author
 Iram Shahzadi
+
+## Automated Server Maintenance
+
+This project uses Linux Bash scripts and Cron scheduling to automate server maintenance.
+
+### Scheduled Tasks
+
+- System information report: Daily at 8:00 AM.
+- Website health monitoring: Every 5 minutes.
+- Portfolio backup: Daily at 8:00 PM.
+
+### Security Features
+
+- Automatic Ubuntu security updates.
+- SSH password authentication disabled.
+- SSH public-key authentication enabled.
+- Private SSH access key protection.
+
+### Backup Storage
+
+Compressed portfolio backups are stored in the `backups/` directory.
