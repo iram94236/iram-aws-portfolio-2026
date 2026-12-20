@@ -1,4 +1,3 @@
-
 #!/bin/bash
 
 echo "================================"
@@ -11,7 +10,7 @@ else
     echo "Docker container: NOT RUNNING"
 fi
 
-if curl -s --max-time 5 http://localhost/ > /dev/null; then
+if curl -fsS --max-time 5 http://localhost/ > /dev/null; then
     echo "Website status: ONLINE"
 else
     echo "Website status: OFFLINE"
