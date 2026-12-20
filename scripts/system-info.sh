@@ -17,6 +17,10 @@ echo "Operating System:"
 lsb_release -d
 
 echo ""
+echo "CPU Information:"
+nproc
+
+echo ""
 echo "Disk Usage:"
 df -h /
 
@@ -25,7 +29,9 @@ echo "Memory Usage:"
 free -h
 
 echo ""
-echo "Uptime:"
+echo "Server Uptime:"
 uptime
 
 echo "================================"
+echo "Report completed successfully!"
+
